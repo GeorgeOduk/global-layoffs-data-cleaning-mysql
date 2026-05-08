@@ -1,5 +1,9 @@
 # Global Layoffs Data Cleaning in MySQL
 
+## Project Links
+- **Portfolio case study:** https://georgeoduk.github.io/data-cleaning.html
+- **GitHub repository:** https://github.com/GeorgeOduk/global-layoffs-data-cleaning-mysql
+
 ## Project Overview
 
 This project demonstrates a structured MySQL data cleaning workflow using a global layoffs dataset. The dataset contains company-level layoff records across different locations, industries, company stages and countries.
