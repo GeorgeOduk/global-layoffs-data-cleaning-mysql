@@ -1,5 +1,5 @@
 /*
-================================================================================
+
 Project: Global Layoffs Data Cleaning in MySQL
 Author: George Oduk
 Tool: MySQL / MySQL Workbench
@@ -33,7 +33,7 @@ Key SQL techniques used:
 - ALTER TABLE
 - DELETE statements
 - Self joins
-================================================================================
+
 */
 
 -- View raw data
